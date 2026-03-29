@@ -1,0 +1,33 @@
+body {
+    background: #1abc9c;
+    font-family: Tahoma, Arial, sans-serif;
+    color: #ffffff;
+    padding: 16px;
+}
+
+.header img {
+display: block;
+width: 318px;
+}
+
+.header a {
+font-family: Tahoma, Arial, sans-serif;
+color: #ffffff;
+}
+
+.header {
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+.article-info {
+display: flex;
+justify-content: space-between;
+margin-bottom: 24px;
+}
+
+.article-author {
+font-weight: 600;
+}
+
